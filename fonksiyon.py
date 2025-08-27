@@ -1,4 +1,5 @@
 import math
-sayi = int(input("Sayı giriniz :"))
-sonuc = math.sqrt(sayi)
+sayi1 = int(input("Sayı giriniz :"))
+sayi2 = int(input("Üs giriniz :"))
+sonuc = sayi1 **  sayi2
 print("Sonuç :",sonuc)
