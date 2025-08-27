@@ -1,4 +1,4 @@
 import math
-sayi = int(input("Kosinüs almak istedğiniz sayıyı giriniz :"))
-sonuc = math.cos(sayi)
+sayi = int(input("Sinüs almak istedğiniz sayıyı giriniz :"))
+sonuc = math.sin(sayi)
 print( "Sonuç :",sonuc)
